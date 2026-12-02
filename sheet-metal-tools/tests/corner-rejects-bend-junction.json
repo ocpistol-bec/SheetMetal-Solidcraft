@@ -1,0 +1,14 @@
+{
+  "entry": "corner-round",
+  "design": "bracket.json",
+  "params": {
+    "corners": [
+      {"type": "edge", "body": "Body1", "index": 8, "point": [120, 0, 1]},
+      {"type": "edge", "body": "Body1", "index": 22, "point": [120, 59, 4]}
+    ],
+    "radius": 5
+  },
+  "expect": {
+    "error": "invalid_input"
+  }
+}

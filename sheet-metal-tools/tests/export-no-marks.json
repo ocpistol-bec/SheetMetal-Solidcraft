@@ -1,0 +1,20 @@
+{
+  "entry": "export-marked-dxf",
+  "design": "bracket.json",
+  "params": {
+    "units": "mm",
+    "curves": "exact",
+    "body": "Body1",
+    "file": "bracket-plain.dxf"
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "body": "Body1",
+        "marks_matched": 0,
+        "marks_missing": []
+      }
+    },
+    "files": ["exports/bracket-plain.dxf"]
+  }
+}

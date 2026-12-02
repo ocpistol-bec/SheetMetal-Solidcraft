@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cut</title>
+  <path d="M12 24L32 12L52 24L32 36Z M24 24L32 18L40 24L32 30Z" fill="#e2e8ef" fill-rule="evenodd"/>
+  <path d="M12 24L32 36L32 46L12 34Z" fill="#b8c3cf"/>
+  <path d="M32 36L52 24L52 34L32 46Z" fill="#8e9faf"/>
+  <path d="M24 24L32 30L32 40L24 34Z" fill="#328bd3"/>
+  <path d="M32 30L40 24L40 34L32 40Z" fill="#236ead"/>
+  <path d="M12 24L32 12L52 24L52 34L32 46L12 34Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24 24L32 18L40 24L32 30Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24 34L32 40L40 34" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24 24L24 34" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linecap="round"/>
+  <path d="M40 24L40 34" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linecap="round"/>
+  <path d="M32 30L32 40" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linecap="round"/>
+</svg>

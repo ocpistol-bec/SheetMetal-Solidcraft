@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Mark</title>
+  <path d="M12 24L32 12L52 24L32 36Z M20 22L28 17.2L36 22L28 26.8Z" fill="#e2e8ef" fill-rule="evenodd"/>
+  <path d="M12 24L32 36L32 46L12 34Z" fill="#b8c3cf"/>
+  <path d="M32 36L52 24L52 34L32 46Z" fill="#8e9faf"/>
+  <path d="M20 22L28 26.8L28 28.3L20 23.5Z" fill="#328bd3"/>
+  <path d="M28 26.8L36 22L36 23.5L28 28.3Z" fill="#236ead"/>
+  <path d="M20 23.5L28 18.7L36 23.5L28 28.3Z" fill="#b9ddf8"/>
+  <path d="M12 24L32 12L52 24L52 34L32 46L12 34Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 22L28 17.2L36 22L28 26.8Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 23.5L28 18.7L36 23.5L28 28.3Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28 26.8L28 28.3" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linecap="round"/>
+</svg>

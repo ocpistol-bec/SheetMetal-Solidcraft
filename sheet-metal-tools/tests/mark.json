@@ -1,0 +1,18 @@
+{
+  "entry": "mark",
+  "design": "bracket.json",
+  "params": {
+    "profiles": [{"type": "profile", "sketch": 6, "index": 0}]
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "feature": 7,
+        "mark": "m1",
+        "body": "Body1",
+        "depth_mm": 0.0254
+      }
+    },
+    "model": {"body_count": 1, "total": {"volume_mm3": 20809.347755251692}}
+  }
+}

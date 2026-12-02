@@ -1,0 +1,11 @@
+{
+  "entry": "mark",
+  "design": "bracket.json",
+  "params": {
+    "profiles": [{"type": "profile", "sketch": 5, "index": 0}]
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "crosses the sheet boundary"
+  }
+}

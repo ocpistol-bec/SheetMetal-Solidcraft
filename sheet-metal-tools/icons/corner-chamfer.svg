@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Corner Chamfer</title>
+  <path d="M12 24L32 12L45 19.8L39 31.8L32 36Z" fill="#e2e8ef"/>
+  <path d="M12 24L32 36L32 46L12 34Z" fill="#b8c3cf"/>
+  <path d="M39 31.8L32 36L32 46L39 41.8Z" fill="#8e9faf"/>
+  <path d="M45 19.8L39 31.8L39 41.8L45 29.8Z" fill="#328bd3"/>
+  <path d="M12 24L32 12L45 19.8L45 29.8L39 41.8L32 46L12 34Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45 19.8L39 31.8" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linecap="round"/>
+  <path d="M39 31.8L32 36L12 24" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45 29.8L39 41.8" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linecap="round"/>
+</svg>

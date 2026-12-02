@@ -1,0 +1,149 @@
+{
+  "id": "sheet-metal-tools",
+  "name": "Sheet Metal Tools",
+  "version": "1.0.0",
+  "description": "Cut, Corner Round, Corner Chamfer and Mark for sheet metal, with a flat-pattern DXF export that routes marked contours to layer 3.",
+  "min_host_version": "0.50.0",
+  "capabilities": ["commands@0.2", "storage@0.1", "dialog@0.1"],
+  "runtime": {
+    "module": "sheet-metal-tools.wasm",
+    "data_format": 1,
+    "commands": [
+      "inspect.classify_points",
+      "model.body_features",
+      "model.edges",
+      "model.faces",
+      "sketch.inspect",
+      "sheet.export_dxf",
+      "sheet.flat_pattern",
+      "sheet.rules",
+      "solid.chamfer",
+      "solid.extrude",
+      "solid.fillet",
+      "storage.get",
+      "storage.patch"
+    ],
+    "entries": [
+      {
+        "name": "cut",
+        "effect": "edit",
+        "dialog_hook": true,
+        "slots": [{"kind": "ribbon", "name": "Sheet Metal"}],
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-icon": "icons/cut.svg",
+          "x-solidcraft-field-order": "declared",
+          "required": ["profiles", "body"],
+          "properties": {
+            "profiles": {
+              "type": "array",
+              "title": "Profiles",
+              "minItems": 1,
+              "x-solidcraft-selection": {"version": 1, "accept": ["profile"]}
+            },
+            "body": {
+              "type": "array",
+              "title": "Sheet body",
+              "minItems": 1,
+              "maxItems": 1,
+              "x-solidcraft-selection": {"version": 1, "accept": ["body"]}
+            },
+            "thickness": {
+              "type": "number",
+              "title": "Thickness",
+              "unit": "mm",
+              "minimum": 0.001
+            }
+          }
+        }
+      },
+      {
+        "name": "corner-round",
+        "effect": "edit",
+        "slots": [{"kind": "ribbon", "name": "Sheet Metal"}],
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-icon": "icons/corner-round.svg",
+          "x-solidcraft-field-order": "declared",
+          "required": ["corners", "radius"],
+          "properties": {
+            "corners": {
+              "type": "array",
+              "title": "Outside corners",
+              "minItems": 1,
+              "x-solidcraft-selection": {"version": 1, "accept": ["edge"]}
+            },
+            "radius": {"type": "number", "title": "Radius", "unit": "mm", "minimum": 0.001}
+          }
+        }
+      },
+      {
+        "name": "corner-chamfer",
+        "effect": "edit",
+        "slots": [{"kind": "ribbon", "name": "Sheet Metal"}],
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-icon": "icons/corner-chamfer.svg",
+          "x-solidcraft-field-order": "declared",
+          "required": ["corners", "setback"],
+          "properties": {
+            "corners": {
+              "type": "array",
+              "title": "Outside corners",
+              "minItems": 1,
+              "x-solidcraft-selection": {"version": 1, "accept": ["edge"]}
+            },
+            "setback": {"type": "number", "title": "Setback", "unit": "mm", "minimum": 0.001}
+          }
+        }
+      },
+      {
+        "name": "mark",
+        "effect": "edit",
+        "dialog_hook": true,
+        "slots": [{"kind": "ribbon", "name": "Sheet Metal"}],
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-icon": "icons/mark.svg",
+          "x-solidcraft-field-order": "declared",
+          "required": ["profiles"],
+          "properties": {
+            "profiles": {
+              "type": "array",
+              "title": "Profile",
+              "minItems": 1,
+              "maxItems": 1,
+              "x-solidcraft-selection": {"version": 1, "accept": ["profile"]}
+            },
+            "depth": {
+              "type": "number",
+              "title": "Depth",
+              "unit": "mm",
+              "minimum": 0.0254,
+              "maximum": 0.0254,
+              "default": 0.0254
+            }
+          }
+        }
+      },
+      {
+        "name": "export-marked-dxf",
+        "effect": "edit",
+        "slots": [{"kind": "ribbon", "name": "Sheet Metal"}],
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-icon": "icons/export-marked-dxf.svg",
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "units": {"type": "string", "title": "Units", "enum": ["mm", "inches"], "default": "mm"},
+            "curves": {"type": "string", "title": "Curves", "enum": ["exact", "arcs"], "default": "exact"},
+            "body": {"type": "string", "title": "Body", "default": ""},
+            "file": {"type": "string", "title": "File name", "default": "flat-marked.dxf", "maxLength": 255}
+          }
+        }
+      }
+    ],
+    "limits": {"fuel": 10000000000, "memory_mib": 64, "deadline_ms": 10000, "host_calls": 128},
+    "permissions": {"command_groups": ["file"], "files": [{"name": "exports", "write": true}]}
+  }
+}

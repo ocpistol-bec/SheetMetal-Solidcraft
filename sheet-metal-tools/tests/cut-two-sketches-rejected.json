@@ -1,0 +1,29 @@
+{
+  "entry": "cut",
+  "design": "bracket.json",
+  "params": {
+    "profiles": [
+      {
+        "type": "profile",
+        "sketch": 4,
+        "index": 0
+      },
+      {
+        "type": "profile",
+        "sketch": 5,
+        "index": 0
+      }
+    ],
+    "body": [
+      {
+        "type": "body",
+        "name": "Body1"
+      }
+    ],
+    "thickness": 2
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "one sketch"
+  }
+}

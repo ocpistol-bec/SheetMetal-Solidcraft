@@ -1,0 +1,35 @@
+{
+  "entry": "cut",
+  "design": "bracket.json",
+  "params": {
+    "profiles": [
+      {
+        "type": "profile",
+        "sketch": 5,
+        "index": 0
+      }
+    ],
+    "body": [
+      {
+        "type": "body",
+        "name": "Body1"
+      }
+    ],
+    "thickness": 2
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "feature": 7,
+        "body": "Body1",
+        "through_mm": 2
+      }
+    },
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 20410.973355251692
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Export Marked DXF</title>
+  <path d="M12 24L32 12L52 24L32 36Z M22 21L28 17.4L34 21L28 24.6Z" fill="#e2e8ef" fill-rule="evenodd"/>
+  <path d="M12 24L32 36L32 46L12 34Z" fill="#b8c3cf"/>
+  <path d="M32 36L52 24L52 34L32 46Z" fill="#8e9faf"/>
+  <path d="M22 21L28 17.4L34 21L28 24.6Z" fill="#236ead"/>
+  <path d="M36 41.5L48 41.5L48 38.5L58 44.5L48 50.5L48 47.5L36 47.5Z" fill="#328bd3"/>
+  <path d="M12 24L32 12L52 24L52 34L32 46L12 34Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M22 21L28 17.4L34 21L28 24.6Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36 41.5L48 41.5L48 38.5L58 44.5L48 50.5L48 47.5L36 47.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

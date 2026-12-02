@@ -1,0 +1,34 @@
+{
+  "entry": "corner-round",
+  "design": "bracket.json",
+  "params": {
+    "corners": [
+      {
+        "type": "edge",
+        "body": "Body1",
+        "index": 8,
+        "point": [
+          120,
+          0,
+          1
+        ]
+      }
+    ],
+    "radius": 5
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "body": "Body1",
+        "kind": "round",
+        "corners": 1
+      }
+    },
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 20800.243263421566
+      }
+    }
+  }
+}

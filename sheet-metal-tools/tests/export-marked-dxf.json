@@ -1,0 +1,24 @@
+{
+  "entry": "export-marked-dxf",
+  "design": "bracket-marked.sc",
+  "params": {
+    "units": "mm",
+    "curves": "exact",
+    "body": "Body1",
+    "file": "bracket-marked.dxf"
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "body": "Body1",
+        "marks_matched": 1,
+        "marks_missing": [],
+        "file": "grant:exports/bracket-marked.dxf",
+        "entities_moved": 4
+      }
+    },
+    "files": [
+      "exports/bracket-marked.dxf"
+    ]
+  }
+}
